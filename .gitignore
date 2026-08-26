@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# 认证 / API 密钥
+auth.json
+
+# 模型与提供商配置（可能含 API key）
+models.json
+models-store.json
+
+# 会话 / 对话记录（含敏感内容）
+sessions/
+
+# 本地信任配置（机器相关）
+trust.json

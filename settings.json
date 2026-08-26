@@ -1,0 +1,16 @@
+{
+  "defaultModel": "deepseek-v4-flash",
+  "defaultProvider": "deepseek",
+  "lastChangelogVersion": "0.84.3",
+  "packages": [],
+  "theme": "light",
+  "hideThinkingBlock": true,
+  "defaultThinkingLevel": "high",
+  "quietStartup": true,
+  "collapseChangelog": false,
+  "treeFilterMode": "default",
+  "doubleEscapeAction": "none",
+  "enableSkillCommands": true,
+  "showHardwareCursor": false,
+  "defaultProjectTrust": "always"
+}
